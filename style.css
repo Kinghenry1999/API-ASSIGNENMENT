@@ -1,0 +1,26 @@
+body {
+    background-color: #f4f4f9;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+}
+
+/* Background with image + dark gradient overlay */
+.hero-section {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.9), 
+      rgba(0, 0, 0, 0.9)
+    ),
+    url('images/books.png') center/cover no-repeat;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.phonetic {
+    margin: 15px 0;
+    font-size: 18px;
+    font-style: italic;
+    color: #444;
+}
